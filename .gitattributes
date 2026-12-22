@@ -1,0 +1,2 @@
+# GitHub blendet dist/ sonst aus der Sprachstatistik aus
+dist/*.js linguist-vendored=false linguist-generated=false
